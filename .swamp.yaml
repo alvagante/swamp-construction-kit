@@ -1,0 +1,7 @@
+swampVersion: 20260522.181145.0
+initializedAt: '2026-05-27T07:13:28.477Z'
+repoId: a0046620-300a-473f-a7f8-5d73dfcb5b25
+tools:
+  - claude
+  - codex
+gitignoreManaged: true
